@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR STAYS - My Bookings</title>
+  <link rel="stylesheet" href="./css/globals.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/my-bookings.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">Noir Stays</div>
+    <div class="nav-links">
+      <a href="./index.html">View Rooms</a>
+      <a href="#" id="logout-btn">Logout</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>My Reservations</h1>
+      <p style="color: var(--white-muted);">Manage your upcoming and past stays.</p>
+    </div>
+
+    <div class="bookings-list" id="bookings-container">
+      <!-- Bookings injected here -->
+      <div style="text-align: center; padding: 40px;"><span class="spinner"></span></div>
+    </div>
+  </main>
+
+  <!-- Cancel Modal -->
+  <div class="modal-overlay" id="cancel-modal">
+    <div class="modal-content" style="max-width: 400px; text-align: center;">
+      <h2 style="margin-bottom: 16px;">Cancel Reservation?</h2>
+      <p style="color: var(--white-muted); margin-bottom: 24px;">Are you sure you want to cancel this booking? This action cannot be undone.</p>
+      
+      <div style="display: flex; gap: 16px; justify-content: center;">
+        <button class="btn-outline" id="close-cancel-modal">No, Keep It</button>
+        <button class="btn-primary" id="confirm-cancel-btn" style="background-color: #ff4d4d; border-color: #ff4d4d; color: white;">Yes, Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/supabase.js"></script>
+  <script type="module" src="./js/my-bookings.js"></script>
+</body>
+</html>

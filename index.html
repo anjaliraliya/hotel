@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR STAYS - Luxury Rooms</title>
+  <link rel="stylesheet" href="./css/globals.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/rooms.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">Noir Stays</div>
+    <div class="nav-links">
+      <span class="user-email" id="user-email-display"></span>
+      <a href="./my-bookings.html">My Bookings</a>
+      <a href="#" id="logout-btn">Logout</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Experience True Luxury</h1>
+    <p>Discover our exclusive selection of refined rooms and suites designed for the ultimate comfort and sophistication.</p>
+  </header>
+
+  <main class="container">
+    <div class="filters-bar">
+      <div class="filter-group">
+        <label for="filter-type">Room Type</label>
+        <select id="filter-type">
+          <option value="All">All Types</option>
+          <option value="Standard">Standard</option>
+          <option value="Deluxe">Deluxe</option>
+          <option value="Suite">Suite</option>
+          <option value="Presidential">Presidential</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-price">Max Price: $<span id="price-val">1500</span>/night</label>
+        <input type="range" id="filter-price" min="100" max="1500" step="50" value="1500">
+      </div>
+      <div class="filter-group">
+        <label for="filter-guests">Guests</label>
+        <select id="filter-guests">
+          <option value="0">Any</option>
+          <option value="1">1 Person</option>
+          <option value="2">2 People</option>
+          <option value="3">3 People</option>
+          <option value="4">4+ People</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="rooms-grid" id="rooms-container">
+      <!-- Rooms will be inserted here -->
+    </div>
+  </main>
+
+  <script type="module" src="./js/supabase.js"></script>
+  <script type="module" src="./js/rooms.js"></script>
+</body>
+</html>
